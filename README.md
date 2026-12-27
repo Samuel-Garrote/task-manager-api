@@ -2,6 +2,8 @@
 
 REST API to manage projects and tasks, built with Spring Boot. Users register, log in with JWT and work only with their own projects and tasks.
 
+**Live demo (first version of the project, same features):** https://task-management-service-frontend.vercel.app
+
 ## Tech stack
 
 Java 21 · Spring Boot 4 · Spring Data JPA · PostgreSQL · Spring Security + JWT · Apache Kafka · JUnit 5 / Mockito · Docker
