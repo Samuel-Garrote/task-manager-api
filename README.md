@@ -65,3 +65,7 @@ The API runs on `http://localhost:8085`. Set `JWT_SECRET` (at least 32 character
 ```
 
 They use an in-memory H2 database, so Docker isn't needed.
+
+## CI/CD
+
+On every push to `main`, GitHub Actions runs the tests. If they pass, it builds the Docker image and publishes it to GitHub Container Registry.
