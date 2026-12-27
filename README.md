@@ -1,5 +1,7 @@
 # Task Manager API
 
+![CI/CD](https://github.com/Samuel-Garrote/task-manager-api/actions/workflows/ci.yml/badge.svg)
+
 REST API to manage projects and tasks, built with Spring Boot. Users register, log in with JWT and work only with their own projects and tasks.
 
 **Live demo (first version of the project, same features):** https://task-management-service-frontend.vercel.app
